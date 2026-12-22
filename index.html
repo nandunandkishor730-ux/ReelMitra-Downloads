@@ -3,39 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#155eef">
-  <title>ReelMitra — Download App</title>
-  <meta name="description" content="Download the official ReelMitra Android app.">
+  <meta name="theme-color" content="#0758e8">
+  <title>ReelMitra — Official Download</title>
+  <meta name="description" content="ReelMitra Android app download. Create, watch and share videos.">
   <style>
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:linear-gradient(145deg,#edf4ff,#fff 58%);color:#111827;display:grid;place-items:center;padding:22px}
-    main{width:min(100%,480px);background:#fff;border:1px solid #e5eaf3;border-radius:26px;padding:30px 24px;text-align:center;box-shadow:0 18px 55px rgba(24,55,110,.12)}
-    .logo{width:76px;height:76px;margin:0 auto 16px;border-radius:22px;background:linear-gradient(145deg,#1769e0,#53a4ff);display:grid;place-items:center;color:#fff;font-size:46px;font-weight:850}
-    h1{font-size:30px;margin:0 0 8px}p{line-height:1.6;color:#526078;margin:0 0 20px}.tag{display:inline-block;border-radius:99px;background:#eaf2ff;color:#155eef;padding:7px 13px;font-size:13px;font-weight:700;margin-bottom:18px}
-    a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 18px;border-radius:14px;background:#155eef;color:#fff;text-decoration:none;font-weight:750;font-size:17px}
-    a:active{transform:scale(.99)}.note{font-size:12px;margin:16px 0 0;color:#718096}.steps{text-align:left;background:#f7f9fc;border-radius:14px;padding:15px 17px;margin-top:22px}.steps b{display:block;margin-bottom:7px}.steps ol{margin:0;padding-left:20px;color:#526078;font-size:14px;line-height:1.7}
-    footer{font-size:12px;color:#8a94a6;margin-top:22px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#101b38;background:radial-gradient(circle at 15% 8%,#9deaff 0,transparent 28%),radial-gradient(circle at 90% 20%,#ffc9ef 0,transparent 25%),linear-gradient(145deg,#0758e8 0%,#24b7ff 42%,#f4f7ff 72%,#dff7ff 100%);min-height:100vh;padding:22px 14px 30px}
+    .page{width:min(100%,560px);margin:0 auto;overflow:hidden;border:4px solid rgba(255,255,255,.75);border-radius:32px;background:linear-gradient(180deg,#fff 0%,#f7fbff 68%,#e9f7ff 100%);box-shadow:0 24px 70px rgba(0,30,110,.3)}
+    .top{padding:22px 20px 14px;text-align:center;background:linear-gradient(120deg,#073ed0,#078bff 58%,#45d5ff);color:white}
+    .eyebrow{font-size:13px;font-weight:850;letter-spacing:.7px;text-transform:uppercase}
+    .pill{display:inline-block;margin-top:10px;padding:8px 16px;border-radius:30px;background:#fff;color:#092e83;font-weight:800;font-size:13px;box-shadow:0 5px 15px #002b7733}
+    .brand{display:flex;align-items:center;justify-content:center;gap:13px;padding:20px 12px 10px}
+    .mark{width:82px;height:82px;flex:none;border-radius:24px;display:grid;place-items:center;background:linear-gradient(145deg,#087cff,#063bd7);color:#fff;font-size:57px;font-weight:950;font-style:italic;box-shadow:inset 0 3px 10px #ffffff66,0 9px 18px #0755c633;border:3px solid #fff}
+    .brand-name{font-size:clamp(35px,9vw,54px);font-weight:950;letter-spacing:-2px;line-height:1;color:#07132d}
+    .brand-name span{color:#075be9}
+    .motto{text-align:center;font-weight:850;color:#08245f;font-size:17px;margin:0 0 15px}
+    .hero{padding:8px 23px 19px;text-align:center}
+    .headline{font-size:clamp(24px,6vw,34px);line-height:1.16;font-weight:950;letter-spacing:-.7px;margin:4px 0 10px}
+    .headline .blue{color:#075be9}.headline .pink{color:#ed246c}
+    .sub{font-size:15px;line-height:1.55;color:#455574;margin:0 auto;max-width:410px}
+    .features{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;padding:13px 12px 18px}
+    .feature{min-width:0;text-align:center;padding:11px 4px 10px;border-radius:17px;background:linear-gradient(160deg,#fff,#eaf2ff);border:1px solid #dce8ff;box-shadow:0 5px 12px #1a5cc51c}
+    .feature:nth-child(2){background:linear-gradient(160deg,#fff,#e5faff)}
+    .feature:nth-child(3){background:linear-gradient(160deg,#fff,#ffeafb)}
+    .feature:nth-child(4){background:linear-gradient(160deg,#fff,#fff1e4)}
+    .feature:nth-child(5){background:linear-gradient(160deg,#fff,#e9ffe9)}
+    .emoji{font-size:27px;display:block;margin-bottom:5px}
+    .feature strong{font-size:clamp(10px,2.5vw,13px);line-height:1.15;display:block}
+    .download-wrap{padding:7px 15px 18px}
+    .download{position:relative;display:flex;align-items:center;justify-content:center;gap:15px;width:100%;min-height:106px;padding:16px 12px;border:4px solid #ffe46b;border-radius:28px;background:linear-gradient(180deg,#2df000 0%,#08b900 48%,#008c16 100%);color:#fff;text-decoration:none;box-shadow:inset 0 3px 0 #ffffff9c,inset 0 -5px 0 #006e0b,0 10px 0 #c77b00,0 16px 22px #003e3338;text-shadow:0 3px 3px #004e19;font-size:clamp(30px,8vw,48px);font-weight:1000;letter-spacing:-1.5px;line-height:1}
+    .download:active{transform:translateY(5px);box-shadow:inset 0 3px 0 #ffffff9c,inset 0 -3px 0 #006e0b,0 5px 0 #c77b00}
+    .download-icon{font-size:49px;line-height:1;flex:none}
+    .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:9px 14px 20px;text-align:center}
+    .trust div{font-size:12px;font-weight:850;color:#18315e;line-height:1.25}
+    .trust span{display:block;font-size:25px;margin-bottom:5px}
+    .footer{padding:19px 12px 22px;text-align:center;background:linear-gradient(110deg,#062eb5,#075ce8,#078dff);color:#fff;font-size:clamp(22px,6vw,32px);font-weight:950;font-style:italic}
+    .footer small{display:block;font-size:12px;font-style:normal;font-weight:600;opacity:.9;margin-top:6px}
+    @media(max-width:380px){body{padding:10px 7px}.page{border-radius:24px}.features{gap:4px;padding-left:7px;padding-right:7px}.feature{padding-left:2px;padding-right:2px}.download{gap:9px;min-height:90px}.download-icon{font-size:40px}.trust{padding-left:8px;padding-right:8px}.trust div{font-size:10px}}
   </style>
 </head>
 <body>
-<main>
-  <div class="logo" aria-label="ReelMitra">P</div>
-  <span class="tag">OFFICIAL ANDROID APP</span>
-  <h1>ReelMitra</h1>
-  <p>वीडियो देखें, अपनी वीडियो शेयर करें और ReelMitra कम्युनिटी से जुड़ें।</p>
-  <a href="https://github.com/nandunandkishor730-ux/ReelMitra/releases/download/reelmitra-build515-release-41/app-release.apk" rel="noopener">
-    <span aria-hidden="true">⬇</span> Download ReelMitra APK
-  </a>
-  <p class="note">Android APK · लगभग 265 MB · Build 515</p>
-  <section class="steps">
-    <b>ऐप इंस्टॉल कैसे करें?</b>
-    <ol>
-      <li>ऊपर Download बटन दबाएँ।</li>
-      <li>डाउनलोड पूरा होने के बाद APK फ़ाइल खोलें।</li>
-      <li>यदि अनुमति माँगे, तो अपने ब्राउज़र या फ़ाइल मैनेजर के लिए Install unknown apps की अनुमति दें।</li>
-      <li>Install दबाकर ReelMitra खोलें।</li>
-    </ol>
-  </section>
-  <footer>ReelMitra · Official app download page</footer>
-</main>
+  <main class="page">
+    <header class="top">
+      <div class="eyebrow">India's Own Short &amp; Long Video App</div>
+      <div class="pill">❤️ Create · Watch · Share</div>
+    </header>
+    <section class="brand" aria-label="ReelMitra">
+      <div class="mark">P</div>
+      <div class="brand-name">Reel<span>Mitra</span></div>
+    </section>
+    <div class="motto">Create · Watch · Share</div>
+    <section class="hero">
+      <h1 class="headline">Watch Short Videos,<br><span class="blue">Create Your Own Content</span><br>and <span class="pink">Enjoy the Fun!</span></h1>
+      <p class="sub">अपनी वीडियो बनाइए, नए क्रिएटर्स से जुड़िए और ReelMitra की दुनिया का हिस्सा बनिए।</p>
+    </section>
+    <section class="features" aria-label="App features">
+      <div class="feature"><span class="emoji">▶️</span><strong>Shorts &amp; Long Videos</strong></div>
+      <div class="feature"><span class="emoji">📸</span><strong>Create with Camera</strong></div>
+      <div class="feature"><span class="emoji">🎵</span><strong>Songs &amp; Effects</strong></div>
+      <div class="feature"><span class="emoji">🔴</span><strong>Go Live</strong></div>
+      <div class="feature"><span class="emoji">🎁</span><strong>Creator Rewards</strong></div>
+    </section>
+    <div class="download-wrap">
+      <a class="download" href="https://github.com/nandunandkishor730-ux/ReelMitra/releases/download/reelmitra-build515-release-41/app-release.apk" rel="noopener" aria-label="Download ReelMitra">
+        <span class="download-icon" aria-hidden="true">⬇</span><span>ReelMitra</span>
+      </a>
+    </div>
+    <section class="trust" aria-label="Download details">
+      <div><span>🛡️</span>Safe<br>Download</div>
+      <div><span>⚡</span>Fast<br>Download</div>
+      <div><span>🤖</span>Android<br>App</div>
+      <div><span>⭐</span>Free<br>to Join</div>
+    </section>
+    <footer class="footer">Let's Reel Together!<small>ReelMitra · Create · Watch · Share</small></footer>
+  </main>
 </body>
 </html>
